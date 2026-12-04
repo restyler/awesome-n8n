@@ -213,12 +213,14 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 
 
 
+
 ---
 
 ## Useful Resources
 
 ### n8n Self‑Hosted
 - [Installing community nodes](https://docs.n8n.io/integrations/community-nodes/installation/)
+- [Which community nodes are verified for n8n 3.0](https://n8nready.com/community-nodes/) - the 95 packages used most in public templates and whether each still loads by default in 3.0
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
