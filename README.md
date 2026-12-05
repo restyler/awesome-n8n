@@ -222,3 +222,4 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+- [n8n Hardened Railway & Docker Template](https://github.com/spleyapp/n8n-hardened-railway) - Open-source security-hardened self-hosted n8n deployment template (post-CVE-2026-21858, Postgres + Redis queue mode, healthchecks, and 1-click Railway manifest)
