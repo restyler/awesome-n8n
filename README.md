@@ -222,3 +222,4 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+- [StructMint B2B & Media n8n Workflows](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/tree/main/workflows/n8n) - Free MIT importable n8n JSON templates (with creator-annotated sticky notes) for B2B hiring/salary monitoring, Google Sheets RS256 upsert syncs, Podcast RSS Whisper-to-RAG transcription, bulk WebP/R2/S3 downloads, PDF OCR/table diffs, and weekly Lighthouse CWV regression watches.
