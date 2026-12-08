@@ -220,5 +220,6 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 ### n8n Self‑Hosted
 - [Installing community nodes](https://docs.n8n.io/integrations/community-nodes/installation/)
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
+- [n8n Production Starter](https://github.com/oriancy/n8n-production-starter) — MIT-licensed hardened Docker Compose starter for n8n + PostgreSQL 17 + Redis + Caddy with automated CI verification and zero exposed DB ports.
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
