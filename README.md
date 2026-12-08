@@ -222,3 +222,4 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+- [Free n8n E-Commerce Workflows (12 Templates)](https://github.com/jistudiodev/free-n8n-ecommerce-workflows) — 12 MIT-licensed, import-ready n8n workflow JSONs for Vinted, Tokopedia, Shopee, TikTok Shop, 1688 & Shopify price monitoring
