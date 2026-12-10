@@ -222,3 +222,4 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+- [n8n-api429-workflow-starter](https://github.com/api429/n8n-api429-workflow-starter) — MIT-licensed n8n `HTTP Request` v4.3 OpenAI-compatible workflow starter and zero-dependency offline Python validator (`verify_n8n_starter.py`) for credential hygiene, `Retry-After` handling, and `finish_reason` checks.
