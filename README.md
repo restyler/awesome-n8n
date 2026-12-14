@@ -222,3 +222,8 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+
+
+### Workflow Template Collections
+- [150 free n8n workflow templates](https://github.com/techwithhanis/free-n8n-workflow-templates) - original, ready-to-import workflows across 23 categories (AI agents, RAG, DevOps, CRM, SEO), MIT licensed, with a Docker Compose setup
+- 
