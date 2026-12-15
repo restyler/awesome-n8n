@@ -198,6 +198,8 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 
 ## 7. File & PDF Manipulation Nodes
 
+- **[exif-strip-zero](https://github.com/AIsNeverDie/exif-strip-zero)** - Zero-dependency, lossless binary EXIF, GPS, XMP & embedded thumbnail stripper for JPEG/PNG/WebP (`< 2ms`, no ExifTool/C++ deps). Includes `n8n/ExifStrip.node.ts`.
+
 
 
 | # | Node | Description | Author | Version | Monthly Downloads | Last Release |
