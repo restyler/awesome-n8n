@@ -222,3 +222,4 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+- [StackGuard](https://github.com/oriancy/stackguard) - Local zero-egress AST security linter for n8n workflows, MCP configs, Docker Compose, and Caddy/Traefik (74 rules, CLI / VS Code / GitHub Action / MCP server, MIT).
