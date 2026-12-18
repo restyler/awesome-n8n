@@ -222,3 +222,6 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+
+### Community Workflows & Templates
+- [FundedThisWeek SEC Form D Startup Funding API & MCP](https://github.com/DPWonder/fundedthisweek-open-data) - Daily verified U.S. SEC Form D operating startup raises via zero-auth [JSON API](https://fundedthisweek.com/data/newly-funded-this-week.json) and CSV feed (CC BY 4.0) for n8n HTTP Request triggers and Slack/CRM workflows.
