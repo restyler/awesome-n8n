@@ -222,3 +222,4 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+- [Clearstream Apify MCP & n8n Templates](https://github.com/clearstream-api/clearstream-apify-mcp-templates) — MIT-licensed n8n workflow templates & community node for 20 pure-HTTP (256 MB, cookie-free) real-time web data APIs (YouTube transcripts/RAG, LinkedIn jobs/company enrichment, Google Ads, Reddit, Shopify, SEC EDGAR, email verification).
