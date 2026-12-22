@@ -222,3 +222,4 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+- [n8n-nodes-transgran-monstr](https://github.com/kurzemnek/n8n-nodes-transgran-monstr) - Zero-dependency in-memory PII pseudonymization (`HMAC-SHA256`) and Zero-PII stop-gate community node for self-hosted n8n before calling external LLM APIs ([npm](https://www.npmjs.com/package/n8n-nodes-transgran-monstr), [docs](https://kurzemnek.ru/tools/monstr), MIT).
