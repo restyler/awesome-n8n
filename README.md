@@ -222,3 +222,5 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+
+- [Zero-LLM n8n Workflows (MIT)](https://github.com/Sir3x/zero-llm-n8n-workflows) - 9 ready-to-import deterministic n8n workflow JSONs for PDF invoices, bank statements, DOCX/PPTX to PDF, PDF unlock/watermark, CRM deduplication, contract redline diffs, resume ATS scoring, 7-ATS hiring intelligence, and SEC EDGAR.
