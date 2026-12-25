@@ -171,6 +171,7 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 
 ## 6. AI, LLM & Voice Nodes
 
+- [n8n AI Agent Workflows Kit](https://chenzhiwei951.github.io/n8n-ai-agent-workflows-kit/) - Ready-to-import n8n AI Agent workflow templates for OpenAI & DeepSeek ([GitHub](https://github.com/chenzhiwei951/n8n-ai-agent-workflows-kit)).
 
 
 | # | Node | Description | Author | Version | Monthly Downloads | Last Release |
