@@ -217,6 +217,7 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 
 ## Useful Resources
 
+- [n8n AI Agent Data Workflows (88 Templates)](https://github.com/logiover/n8n-ai-agent-data-workflows) - 88 ready-to-import n8n JSON workflow templates for AI/RAG grounding, European KYB/VAT verification, domain WHOIS/RDAP, email security audits, PubMed, SEC EDGAR, and central bank rates.
 ### n8n Self‑Hosted
 - [Installing community nodes](https://docs.n8n.io/integrations/community-nodes/installation/)
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
