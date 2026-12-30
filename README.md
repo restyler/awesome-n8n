@@ -170,6 +170,7 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 
 
 ## 6. AI, LLM & Voice Nodes
+- **[n8n-nodes-gikyapi](https://www.npmjs.com/package/n8n-nodes-gikyapi)** ([GitHub](https://github.com/GikyAPI/n8n-nodes-gikyapi)) — Unified n8n community node for 54+ AI video, image, and music generation models (Google Flow AI, Seedance 2.5, Wan 3.0, Happy Wan, Nano Banana, Kling, Veo) via [GikyAPI](https://gikyapi.com/).
 
 
 
