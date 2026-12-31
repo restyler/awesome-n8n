@@ -222,3 +222,5 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
 - [Web scraping in n8n](https://pixeljets.com/blog/web-scraping-in-n8n/)
 - [n8n for developers](https://pixeljets.com/blog/n8n/)
+
+- [n8n TikTok Shop Automation Workflows (OpenAPI 3.1)](https://github.com/JanineZheng/n8n-tiktok-shop-workflows) — 7 open-source n8n templates for multi-account TikTok Shop video & 1–15 image photo carousel scheduling, multi-location POI publishing, comment auto-reply, and Spark Ads authorization codes
