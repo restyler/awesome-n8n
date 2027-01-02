@@ -142,6 +142,7 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 | 76 | [@tehw0lf/n8n-nodes-toon](https://www.npmjs.com/package/@tehw0lf/n8n-nodes-toon) ✅ | Convert between TOON (Token-Oriented Object Notation) and JSON. | [@tehw0lf](https://github.com/tehw0lf) | 1.4.42 | 6,124 | 2026-11-22 |
 | 92 | [n8n-nodes-openpgp](https://www.npmjs.com/package/n8n-nodes-openpgp) 🆕 | OpenPGP encrypt, decrypt, sign and verify, with keys or passwords. | [@calvertjadon](https://github.com/calvertjadon) | 0.2.61 | 4,580 | 2026-11-25 |
 | 96 | [n8n-nodes-tesseractjs](https://www.npmjs.com/package/n8n-nodes-tesseractjs) | Exposes Tesseract.js, an OCR library that detects text on images. | [@jreyesr](https://github.com/jreyesr) | 1.7.0 | 4,529 | 2026-10-16 |
+| - | [n8n-nodes-compliance-audit](https://www.npmjs.com/package/n8n-nodes-compliance-audit) | Zero-dependency WCAG 2.2 AA / EAA, GDPR Consent Mode v2, EU AI Act Art. 50 & CWV storefront compliance auditor with PDF/HTML/SARIF outputs. | [@limbslayer5](https://github.com/limbslayer5/n8n-nodes-compliance-audit) | 1.3.0 | 5,000+ | 2027-01-02 |
 
 
 ## 5. API & Cloud Integrations Nodes
