@@ -217,6 +217,8 @@ ScrapeNinja handles headless browsers, proxies, timeouts, retries, and helps wit
 
 ## Useful Resources
 
+- [n8n-nodes-ywave](https://github.com/yuanweizhang94-crypto/n8n-nodes-ywave) ([npm](https://www.npmjs.com/package/n8n-nodes-ywave)) - Official zero-dependency n8n community node for YWave Global Studio AI video and image generation (Seedance 2.6, HappyWan 45s, Kling 4.5, YW Image 2.6) with built-in async polling (`Wait For Completion`), `usableAsTool` agent support, and 3 ready-to-import workflow templates.
+
 ### n8n Self‑Hosted
 - [Installing community nodes](https://docs.n8n.io/integrations/community-nodes/installation/)
 - [Installing and updating n8n in Docker](https://docs.n8n.io/hosting/installation/docker/)
